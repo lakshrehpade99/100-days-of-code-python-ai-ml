@@ -1,0 +1,21 @@
+#Day 02 :Variables and Data Types
+name = "Laksh"       #string
+age = 20             #integer
+height = 1.78        #float
+is_student = True    #boolean
+city = "Pune"        #string
+college = "MIT Academy of Engineering" #string
+branch = "Computer Engineering"  #string
+semester = 1         #integer
+
+
+print("Name:",name,"| Type:",type(name).__name__)
+print("Age:",age,"| Type:",type(age).__name__)
+print("Height(in metre):",height,"| Type:",type(height).__name__) 
+print("Student?:",is_student,"| Type:",type(is_student).__name__)
+print("City:",city,"| Type:",type(city).__name__)
+print("Name of institute/college:",college,"| Type:",type(college).__name__)
+print("Branch:",branch,"| Type:",type(branch).__name__)
+print("Semester:",semester,"| Type:",type(semester).__name__)
+
+#we can just use type(name) it will give full type object <class 'str'> but if you want only name of variable type use .__name__ 
