@@ -1,2 +1,20 @@
-# 100-days-of-code-python-ai-ml
-100 Days of Code: daily Python programs from basics to data science, machine learning and AI. 
+# 100 Days of Code: Python to AI/ML
+
+My daily journey from Python basics to data science, machine learning and AI. Learning in public as a CS student, one commit per day.
+
+## Roadmap
+- Days 1-20: Python fundamentals
+- Days 21-40: Data science (NumPy, Pandas, Matplotlib)
+- Days 41-65: Machine learning (scikit-learn)
+- Days 66-85: AI and deep learning, NLP, generative AI concepts
+- Days 86-100: Real-world projects
+
+## Progress
+- [x] Day 001: Hello World and Introduction
+- [x] Day 002: Variables and Data Types
+- [x] Day 003: Arithmetic Operators
+- [x] Day 004: User Input and Type Conversion
+- [ ] Day 005: Even or Odd Number
+
+## Structure
+Each day's code is in its section folder, for example `01-python-fundamentals/`. My notes are in `notes/`.
