@@ -1,0 +1,7 @@
+# Day 4: User Input and Type Conversion
+
+- `input()` always returns text, so `"5" + "3"` gives `53`, while `int("5") + int("3")` gives `8`.
+- `.isdigit()` checks the input before `int()`, so the program doesn't crash on `abc`.
+- Limitation: `isdigit()` rejects negative numbers and decimals.
+- f-strings, like `f"Hello, {name}!"`, put values straight into text.
+- Next: even or odd number.
