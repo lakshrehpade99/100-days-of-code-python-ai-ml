@@ -1,0 +1,6 @@
+# Day 2: Variables and Data Types
+
+- Four basic types: `str` (text), `int` (whole number), `float` (decimal), `bool` (True/False).
+- `type(x)` gives `<class 'str'>`; adding `.__name__` gives just `str`.
+- Changing `age = 20` to `age = "20"` changes its type from `int` to `str`.
+- Next: arithmetic operators.
