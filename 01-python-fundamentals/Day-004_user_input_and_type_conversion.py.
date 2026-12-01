@@ -1,0 +1,19 @@
+# Day 04: User Input and Type Conversion
+name = input("Enter your name: ").strip()
+age = input("Enter your age: ").strip()
+
+if not age.isdigit():
+    print("Please enter your age as a whole number.")
+else:
+    age = int(age)
+    print(f"Hello, {name}! Next year you will be {age + 1}.")
+
+
+a = input("First number: ")
+b = input("Second number: ")
+print("Without conversion:", a + b)
+if a.isdigit() and b.isdigit():
+    print("With conversion:", int(a) + int(b)) #adds the number 
+else:
+    print("Please enter whole numbers.")
+
