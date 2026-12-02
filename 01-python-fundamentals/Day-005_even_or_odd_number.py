@@ -14,6 +14,6 @@ else:
 # output = 7 is odd.
 
 # To check whether a number is divisible by any  number 
-# for example we have taken here 5
+# for example we have taken here 5 , whether the number is divisible by 5
 if number % 5 == 0:
     print(number, "is also divisible by 5.")
