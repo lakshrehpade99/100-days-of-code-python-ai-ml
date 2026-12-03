@@ -16,6 +16,7 @@ My daily journey from Python basics to data science, machine learning and AI. Le
 - [x] Day 004: User Input and Type Conversion
 - [x] Day 005: Even or Odd Number
 - [x] Day 006: Positive, Negative or Zero
+- [ ] Day 007: Largest of Three Numbers.
 
 ## Structure
 Each day's code is in its section folder, for example `01-python-fundamentals/`. My notes are in `notes/`.
