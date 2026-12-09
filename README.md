@@ -18,7 +18,8 @@ My daily journey from Python basics to data science, machine learning and AI. Le
 - [x] Day 006: Positive, Negative or Zero
 - [x] Day 007: Largest of Three Numbers
 - [x] Day 008: Simple Calculator
-- [ ] Day 009: Conditional Statements and Grade Calculator
-
+- [x] Day 009: Conditional Statements and Grade Calculator
+- [x] Day 010: For Loop
+- [x] Day 011: While Loop.
 ## Structure
 Each day's code is in its section folder, for example `01-python-fundamentals/`. My notes are in `notes/`.
