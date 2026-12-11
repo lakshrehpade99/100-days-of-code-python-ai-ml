@@ -20,6 +20,10 @@ My daily journey from Python basics to data science, machine learning and AI. Le
 - [x] Day 008: Simple Calculator
 - [x] Day 009: Conditional Statements and Grade Calculator
 - [x] Day 010: For Loop
-- [x] Day 011: While Loop.
+- [x] Day 011: While Loop
+- [x] Day 012: Multiplication Table
+- [x] Day 013: Sum of Natural Numbers
+- [ ] Day 014: Factorial
+
 ## Structure
 Each day's code is in its section folder, for example `01-python-fundamentals/`. My notes are in `notes/`.
