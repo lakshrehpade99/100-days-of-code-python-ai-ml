@@ -1,0 +1,6 @@
+# Day 12: Multiplication Table
+
+- `range(1, 11)` gives 1 to 10; the end number is not included.
+- On each round of the loop, `multiplier` takes the next number.
+- An f-string like `f"{number} x {multiplier} = {number * multiplier}"` can calculate inside the braces.
+- Next: sum of natural numbers.
