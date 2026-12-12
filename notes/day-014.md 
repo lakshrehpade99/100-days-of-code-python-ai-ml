@@ -1,0 +1,9 @@
+# Day 14: Factorial
+
+- n! means 1 x 2 x 3 x ... x n, for example 5! = 120.
+- `result = 1` is the starting value for a product; starting at 0 would keep everything 0.
+- `result *= value` is shorthand for `result = result * value`.
+- `range(2, number + 1)` starts at 2 because multiplying by 1 changes nothing.
+- 0! = 1, and the loop simply doesn't run for 0 or 1.
+- Factorial is not defined for negative numbers, so an `if` guard rejects them.
+- Next: Fibonacci series.
