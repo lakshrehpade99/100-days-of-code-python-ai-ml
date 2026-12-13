@@ -25,6 +25,7 @@ My daily journey from Python basics to data science, machine learning and AI. Le
 - [x] Day 013: Sum of Natural Numbers
 - [x] Day 014: Factorial
 - [x] Day 015: Fibonacci Series 
+- [ ] Day 016: Prime Number Checker
 
 ## Structure
 Each day's code is in its section folder, for example `01-python-fundamentals/`. My notes are in `notes/`.
