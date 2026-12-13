@@ -1,0 +1,7 @@
+# Day 15: Fibonacci Series
+
+- Each Fibonacci number is the sum of the previous two: 0, 1, 1, 2, 3, 5, 8, ...
+- `a, b = b, a + b` updates both variables together: the right side is calculated first using the old values.
+- `for _ in range(count)` repeats `count` times; `_` is a loop variable I don't need.
+- `series.append(a)` adds an item to the end of a list (lists come on Day 18).
+- Next: prime number checker.
