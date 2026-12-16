@@ -1,0 +1,9 @@
+# Day 18: Lists and List Operations
+
+- A list holds several values in order, in square brackets, and can be changed.
+- `.append(x)` adds to the end, `.remove(x)` deletes the first match, `.sort()` sorts the list itself.
+- `.remove()` crashes with a `ValueError` if the value is not in the list.
+- `max()`, `sum()` and `len()` work on the whole list; average = `sum(scores) / len(scores)`.
+- Indexing starts at 0; `scores[-1]` is the last item.
+- This is the list from Day 7's `max()` version, which used an empty list, `.append()` in a for loop, and `max()`.
+- Next: tuples, sets and dictionaries.
