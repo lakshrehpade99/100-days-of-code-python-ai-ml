@@ -27,7 +27,8 @@ My daily journey from Python basics to data science, machine learning and AI. Le
 - [x] Day 015: Fibonacci Series 
 - [x] Day 016: Prime Number Checker
 - [x] Day 017: String Operations 
-- [ ] Day 018: Lists and List Operations 
+- [x] Day 018: Lists and List Operations 
+- [ ] Day 019: Tuples, Sets and Dictionaries
 
 ## Structure
 Each day's code is in its section folder, for example `01-python-fundamentals/`. My notes are in `notes/`.
