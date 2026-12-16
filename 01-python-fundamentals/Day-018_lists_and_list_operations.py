@@ -9,3 +9,9 @@ scores.sort()
 print("Updated scores:", scores)
 print("Highest:", max(scores))
 print("Average:", sum(scores) / len(scores))
+
+
+numbers = []
+for label in ("first", "second", "third"):
+    numbers.append(float(input(f"Enter the {label} number: ")))
+print("Largest number:", max(numbers))
