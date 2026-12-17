@@ -1,0 +1,8 @@
+# Day 19: Tuples, Sets and Dictionaries
+
+- Tuple `( )`: like a list but cannot be changed; `student[0] = "x"` gives a TypeError.
+- Set `{ }`: unique values only, with no guaranteed order, so duplicates disappear.
+- Dictionary `{key: value}`: look up a value by its key, for example `marks["Programming"]`.
+- `.items()` lets a for loop go through keys and values together.
+- A missing key crashes with a `KeyError`; `.get(key, default)` avoids it.
+- Next: functions and a mini calculator.
