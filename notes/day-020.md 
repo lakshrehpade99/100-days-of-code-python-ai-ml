@@ -1,0 +1,9 @@
+# Day 20: Functions and Mini Calculator
+
+- `def name(parameters):` defines a reusable function; parameters are its inputs.
+- `return` sends a value back and ends the function immediately.
+- `raise ValueError("message")` creates an error on purpose.
+- `try` / `except ValueError as error` handles an error instead of crashing, and shows the message.
+- This is the same calculator as Day 8, rewritten as a function with error handling.
+- Python fundamentals complete (Days 1-20).
+- Next: NumPy introduction, in a new folder for data science.
