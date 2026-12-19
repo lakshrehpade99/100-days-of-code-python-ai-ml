@@ -1,0 +1,9 @@
+# Day 21: NumPy Introduction
+
+- NumPy is the library for fast number work in Python, used by most data science and ML tools.
+- `import numpy as np` loads it with the standard short name `np`.
+- `np.array([...])` makes an array from a list.
+- `.shape` gives the size: `(5,)` means 5 items in one row.
+- `.mean()`, `.max()`, `.min()`, `.sum()` work directly on the array.
+- Array operations apply to every item at once: `values * 2` doubles all, while a list `* 2` repeats the list.
+- Next: NumPy arrays and shapes.
