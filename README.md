@@ -30,7 +30,9 @@ My daily journey from Python basics to data science, machine learning and AI. Le
 - [x] Day 018: Lists and List Operations 
 - [x] Day 019: Tuples, Sets and Dictionaries
 - [x] Day 020: Functions and Mini Calculator
-- [ ] Day 021: NumPy Introduction below it
+- [x] Day 021: NumPy Introduction below it
+- [x] Day 022: NumPy Arrays and Shapes.
+- [ ] Day 023: NumPy Array Operations below it. Commit
 
 ## Structure
 Each day's code is in its section folder, for example `01-python-fundamentals/`. My notes are in `notes/`.
