@@ -35,7 +35,8 @@ My daily journey from Python basics to data science, machine learning and AI. Le
 - [x] Day 023: NumPy Array Operations 
 - [x] Day 024: Pandas Introduction
 - [x] Day 025: Create and Read a DataFrame
-- [ ] Day 026: Read a CSV Dataset
+- [x] Day 026: Read a CSV Dataset
+- [ ] Day 027: Filter and Sort Data
 
 
 ## Structure
