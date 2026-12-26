@@ -1,0 +1,10 @@
+# Day 27: Filter and Sort Data
+
+- `data[data["marks"] >= 80]` filters rows: the condition is a True/False mask, same idea as NumPy.
+- Filtered rows keep their original index numbers.
+- Combine conditions with `&` and brackets: `data[(a) & (b)]`.
+- `.sort_values("marks", ascending=False)` sorts by a column, highest first.
+- Filtering and sorting return a new table; they do not change the original.
+- A misspelled column name gives a KeyError.
+- Fixed a doubled-backslash bug in the given code.
+- Next: handle missing values.
