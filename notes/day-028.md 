@@ -1,0 +1,9 @@
+# Day 28: Handle Missing Values
+
+- Missing values appear as NaN; `None` in the code becomes NaN, so integer columns show as floats (19.0).
+- `data.isna().sum()` counts missing values per column.
+- `.fillna(value)` replaces NaN; `.dropna()` removes rows that contain NaN.
+- Median is safer than mean when there are extreme values; the mean is pulled by them.
+- Filling with 0 can be misleading, for example for exam scores.
+- Fixed a doubled-backslash bug in the given code.
+- Next: data cleaning.
