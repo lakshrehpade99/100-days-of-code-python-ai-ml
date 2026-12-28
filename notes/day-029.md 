@@ -1,0 +1,9 @@
+# Day 29: Data Cleaning
+
+- `.str.strip()` removes spaces from the start and end of every text value in a column.
+- `.dropna(subset=["name"])` removes rows only where that column is missing.
+- `.drop_duplicates()` removes exact duplicate rows, keeping the first.
+- Order matters: clean the text first, then remove duplicates, because spaces hide duplicates.
+- `.str.lower()` makes case consistent so "asha" and "Asha" match.
+- Fixed a doubled-backslash bug in the given code.
+- Next: Matplotlib line chart.
