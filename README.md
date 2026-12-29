@@ -39,7 +39,8 @@ My daily journey from Python basics to data science, machine learning and AI. Le
 - [x] Day 027: Filter and Sort Data
 - [x] Day 028: Handle Missing Values
 - [x] Day 029: Data Cleaning below it
-- [ ] Day 030: Matplotlib Line Chart
+- [x] Day 030: Matplotlib Line Chart
+- [ ] Day 031: Matplotlib Bar Chart below it
 
 ## Structure
 Each day's code is in its section folder, for example `01-python-fundamentals/`. My notes are in `notes/`.
