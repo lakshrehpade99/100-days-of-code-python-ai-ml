@@ -1,0 +1,8 @@
+# Day 31: Matplotlib Bar Chart
+
+- A bar chart compares categories; a line chart shows change across a sequence.
+- `plt.bar(categories, values)` draws one bar per category.
+- `plt.ylim(0, 100)` fixes the y-axis range; starting at 0 keeps differences honest.
+- `plt.barh()` draws horizontal bars; `plt.bar_label(bars)` prints the values on the bars.
+- A truncated axis (for example starting at 70) makes small differences look large.
+- Next: histogram.
