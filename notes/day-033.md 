@@ -1,0 +1,9 @@
+# Day 33: Pie Chart
+
+- A pie chart shows how a whole is split into parts; it works best with five or fewer slices.
+- `plt.pie(values, labels=labels)` sizes each slice by its share of the total.
+- `autopct="%1.1f%%"` prints percentages with one decimal place.
+- `startangle=90` starts at the top; `plt.axis("equal")` keeps the pie circular.
+- `explode` pulls a slice out; `wedgeprops={"width": 0.5}` makes a donut.
+- For comparing close values, a bar chart is easier to read.
+- Next: basic statistics.
