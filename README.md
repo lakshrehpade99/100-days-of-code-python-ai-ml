@@ -40,7 +40,10 @@ My daily journey from Python basics to data science, machine learning and AI. Le
 - [x] Day 028: Handle Missing Values
 - [x] Day 029: Data Cleaning below it
 - [x] Day 030: Matplotlib Line Chart
-- [ ] Day 031: Matplotlib Bar Chart below it
-
+- [x] Day 031: Matplotlib Bar Chart below it
+- [x] Day 032: Histogram
+- [x] Day 033: Pie Chart
+- [x] Day 034: Basic Statistics.
+- [ ] Day 035: Mean Median and Mode 
 ## Structure
 Each day's code is in its section folder, for example `01-python-fundamentals/`. My notes are in `notes/`.
