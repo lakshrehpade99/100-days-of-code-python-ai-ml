@@ -1,0 +1,8 @@
+# Day 34: Basic Statistics
+
+- `statistics` is a built-in module: `mean`, `median`, `mode`.
+- Mean is the total divided by the count; median is the middle value of the sorted list; mode is the most common value.
+- Range is `max(scores) - min(scores)`; the module has no range function.
+- One extreme value pulls the mean but not the median, so the median is safer with outliers.
+- `statistics.multimode()` handles ties for most common; an empty list gives a StatisticsError.
+- Next: mean, median and mode in more detail.
